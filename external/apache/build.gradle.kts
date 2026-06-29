@@ -36,3 +36,9 @@ tasks.compileJava {
     dependsOn("ClassUtilsX")
     dependsOn("SerializationUtilsX")
 }
+
+java {
+    toolchain {
+        languageVersion.set(JavaLanguageVersion.of(25))
+    }
+}

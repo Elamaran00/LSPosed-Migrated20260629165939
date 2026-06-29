@@ -9,3 +9,9 @@ android {
 }
 
 dependencies { api(libs.rikkax.parcelablelist) }
+
+java {
+    toolchain {
+        languageVersion.set(JavaLanguageVersion.of(25))
+    }
+}

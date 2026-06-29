@@ -170,3 +170,9 @@ tasks.register<KtfmtFormatTask>("format") {
 }
 
 ktfmt { kotlinLangStyle() }
+
+java {
+    toolchain {
+        languageVersion.set(JavaLanguageVersion.of(25))
+    }
+}

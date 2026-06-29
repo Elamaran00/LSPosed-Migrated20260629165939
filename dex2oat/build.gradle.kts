@@ -7,3 +7,9 @@ android {
 
     externalNativeBuild { cmake { path("src/main/cpp/CMakeLists.txt") } }
 }
+
+java {
+    toolchain {
+        languageVersion.set(JavaLanguageVersion.of(25))
+    }
+}

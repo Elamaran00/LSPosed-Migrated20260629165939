@@ -221,3 +221,9 @@ androidComponents {
 evaluationDependsOn(":app")
 
 evaluationDependsOn(":daemon")
+
+java {
+    toolchain {
+        languageVersion.set(JavaLanguageVersion.of(25))
+    }
+}
